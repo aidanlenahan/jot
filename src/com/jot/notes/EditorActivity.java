@@ -193,7 +193,7 @@ public class EditorActivity extends BaseActivity implements SketchView.Listener 
 
         metaTv = new TextView(this);
         metaTv.setTextSize(12);
-        metaTv.setTextColor(pal.faint);
+        metaTv.setTextColor(pal.sub);
         metaTv.setPadding(0, 0, 0, dp(10));
         content.addView(metaTv);
         updateMeta();

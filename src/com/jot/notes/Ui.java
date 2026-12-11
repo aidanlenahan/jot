@@ -45,11 +45,11 @@ public final class Ui {
         p.dark = dark;
         if (!dark) {
             p.bg = 0xFFFAFAF7; p.card = 0xFFFFFFFF; p.border = 0xFFE6E5DF; p.text = 0xFF1D1D1B; p.sub = 0xFF6B6B66;
-            p.faint = 0xFFAAA9A3; p.accent = 0xFF2F6F5E; p.onAccent = 0xFFFFFFFF; p.highlight = 0xFFFFE58A;
+            p.faint = 0xFF8A8983; p.accent = 0xFF2F6F5E; p.onAccent = 0xFFFFFFFF; p.highlight = 0xFFFFE58A;
             p.codeBg = 0xFFF0EFEA; p.ripple = 0x22000000; p.danger = 0xFFB3261E;
         } else {
             p.bg = 0xFF151515; p.card = 0xFF1F1F1E; p.border = 0xFF2E2E2C; p.text = 0xFFECECE8; p.sub = 0xFFA3A39D;
-            p.faint = 0xFF6C6C67; p.accent = 0xFF7CC4AE; p.onAccent = 0xFF0E2A22; p.highlight = 0xFF6B5A1E;
+            p.faint = 0xFF7E7E78; p.accent = 0xFF7CC4AE; p.onAccent = 0xFF0E2A22; p.highlight = 0xFF6B5A1E;
             p.codeBg = 0xFF2A2A28; p.ripple = 0x33FFFFFF; p.danger = 0xFFF2B8B5;
         }
         return p;

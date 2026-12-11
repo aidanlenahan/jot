@@ -132,7 +132,7 @@ public class MainActivity extends BaseActivity {
         list.setAdapter(adapter);
         listWrap.addView(list, new FrameLayout.LayoutParams(-1, -1));
         empty = new TextView(this);
-        empty.setTextColor(pal.faint);
+        empty.setTextColor(pal.sub);
         empty.setTextSize(15);
         empty.setGravity(Gravity.CENTER);
         empty.setPadding(Ui.dp(this, 40), 0, Ui.dp(this, 40), Ui.dp(this, 80));
@@ -430,7 +430,7 @@ public class MainActivity extends BaseActivity {
         TextView date = new TextView(this);
         date.setText(trashMode ? "Deleted " + relative(n.trashed).toLowerCase(Locale.ROOT) : relative(n.updated));
         date.setTextSize(12);
-        date.setTextColor(pal.faint);
+        date.setTextColor(pal.sub);
         date.setSingleLine(true);
         meta.addView(date);
         if (n.hasSketch()) meta.addView(metaIcon(Ui.I_SKETCH));
@@ -439,7 +439,7 @@ public class MainActivity extends BaseActivity {
             TextView f = new TextView(this);
             f.setText(n.folder);
             f.setTextSize(12);
-            f.setTextColor(pal.faint);
+            f.setTextColor(pal.sub);
             f.setSingleLine(true);
             f.setEllipsize(TextUtils.TruncateAt.END);
             f.setPadding(10 * d, 0, 0, 0);
